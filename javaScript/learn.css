@@ -1,0 +1,19 @@
+*{
+    margin : 0px;
+    padding: 0px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav{
+    display: flex;
+    padding: 23px, ;
+    padding-left: 30;
+    background-color:  gray;
+}
+
+nav li{
+    list-style: none;
+    padding: 0;
+    justify-content: space-evenly;
+    padding-left: 50px;
+}
